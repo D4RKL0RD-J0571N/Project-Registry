@@ -9,9 +9,13 @@ These are partial system reviews, not complete audits of each project.
 | Project | Candidate profile | Reviewed areas |
 |---|---|---|
 | 2DRPG | [Profile](../handoff/projects/2drpg-527efb7.md) | Per-skill XP progression; data validation; partial save/load behavior |
+| 2D_RPG-master | [Profile](../handoff/projects/2d-rpg-master-d2aad63.md) | Actor/stat data, base container, movement helpers, early level-threshold model |
+| Project-X | [Profile](../handoff/projects/project-x-b090314.md) | Use-based skill XP, actor XP, item pooling/inventory, player save DTO |
+| 1DayGame | [Profile](../handoff/projects/1daygame-9349fa3.md) | Prim-style maze generation, echo-based reveal, player input and exit event |
 | Prototype RGP | [Profile](../handoff/projects/prototype-rgp-460bbba.md) | Actor progression; inventory, equipment, and effect contracts |
 | DatingSimEngine — RPG 2026 | [Profile](../handoff/projects/datingsimengine-c7d8875.md) | Combat and health; inventory; seeded world-generation pipeline |
 | 3D 2D World | [Profile](../handoff/projects/3d-2d-world-74e7778.md) | Skill progression; faction reputation/disposition; event, service, pool, and inventory patterns |
+| VisualNovelEngine | [Profile](../handoff/projects/visualnovelengine-69a0f4a.md) | Dialogue graph, conditional choices, narrative actions, flag/time/stat persistence |
 | Character Companion Game | [Profile](../handoff/projects/character-companion-game-8f20a98.md) | Relationship-style affection, moods, reactions, and persistence |
 | Signal Breacher | [Profile](../handoff/projects/signal-breacher-991ce2d.md) | Tactical skills, generated weapons, swarm movement, run configuration, and save envelopes |
 

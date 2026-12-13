@@ -39,5 +39,6 @@ A broad source-file estimate across the 81 candidate roots found about **88,654 
 - [3-way Inventory Reconciliation](projects/3-way-inventory-reconciliation.md)
 - [OmniFetch](projects/omnifetch.md)
 - [Fulcrum](projects/fulcrum.md)
+- [1DayGame](projects/1daygame.md)
 
 Every keep/document choice remains the human's. The knowledge base describes evidence; it does not decide which projects or patterns should be reused.

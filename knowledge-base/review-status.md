@@ -2,7 +2,7 @@
 
 All **81 project candidates** remain in the same review queue and keep/document decisions remain pending. RPG candidates are reviewed first because they provide the initial game-design context. Non-RPG projects will receive the same source, behavior, boundary, and reuse analysis afterward.
 
-Current coverage: **25 knowledge-base pages cover 26 candidate profiles** (the two Lumina profiles share identical source files and one linked note). These are selected, partial source reviews; **55 candidates still have only their inventory profile** and no code-grounded page.
+Current coverage: **26 knowledge-base pages cover 27 candidate profiles** (the two Lumina profiles share identical source files and one linked note). These are selected, partial source reviews; **54 candidates still have only their inventory profile** and no code-grounded page.
 
 ## Selected systems with source reviewed
 
@@ -23,6 +23,7 @@ These are partial system reviews, not complete audits of each project.
 | Character Companion Game | [Profile](../handoff/projects/character-companion-game-8f20a98.md) | Relationship-style affection, moods, reactions, and persistence |
 | Signal Breacher | [Profile](../handoff/projects/signal-breacher-991ce2d.md) | Tactical skills, generated weapons, swarm movement, run configuration, and save envelopes |
 | SmutCombatDemo | [Profile](../handoff/projects/smutcombatdemo-05f4fd1.md) | Passage-driven encounter state, response modifiers, guard-break threshold, satisfaction rewards, unlock spending, and missing passage references |
+| android-mobile-game-audit-studio | [Profile](../handoff/projects/android-mobile-game-audit-studio-a6c56ba.md) | Shared audit harness, four isolated game domains, scorecard defaults, simulated monetization, local persistence, and browser stress metrics |
 
 ## Cross-domain source reviews
 

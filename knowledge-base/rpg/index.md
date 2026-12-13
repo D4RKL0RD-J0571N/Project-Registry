@@ -2,7 +2,7 @@
 
 This is the first RPG-focused slice of the code-grounded library. It records patterns found in existing projects; it does not prescribe one final RPG design. The sections below keep mechanics, implementation, unfinished areas, and reuse inferences separate so an LLM can answer from evidence without treating every prototype as finished or correct.
 
-For an offline, portable synthesis of the reviewed RPG mechanics, see the [RPG architecture blueprint — version 3](../../UNITY_TEMPLATE_ARCHITECTURE%203.md). It includes standalone implementation recipes; project-specific notes below preserve evidence and source caveats.
+For an LLM tasked with implementing a mechanic, start with the [RPG mechanics implementation guide](../../handoff/RPG_MECHANICS_IMPLEMENTATION_GUIDE.md). Version 3 is optional architecture and mechanics background; the project-specific notes below preserve evidence and source caveats.
 
 ## Source-reviewed examples
 

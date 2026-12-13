@@ -4,6 +4,8 @@ This Markdown corpus is the first inventory pass for a future searchable “back
 
 ## How to use this folder
 
+For an LLM implementing a mechanic, start with the [RPG Mechanics Implementation Guide](RPG_MECHANICS_IMPLEMENTATION_GUIDE.md). Version 3 is optional architecture and mechanics background.
+
 1. Start with [Project candidates](projects/index.md) to review individual projects.
 2. Use [Mechanics and implementation search index](projects/mechanics-index.md) for source-area clues and a short list of code-reviewed reusable patterns; each claim is labeled by evidence level.
 3. Use [Verified mechanics and implementations](projects/verified-implementations.md) for summaries supported by project docs or source code.
@@ -12,7 +14,7 @@ This Markdown corpus is the first inventory pass for a future searchable “back
 6. Read [Recursive scan report](scan-report.md) for scan scope and limitations.
 7. Open `source-notes/` for existing registry audits and reusable-code references.
 8. Use [Code-grounded knowledge base](../knowledge-base/README.md) for source-derived behavior and actual code excerpts.
-9. Use [RPG architecture blueprint — version 3](source-notes/references/UNITY_TEMPLATE_ARCHITECTURE%203.md) for self-contained RPG mechanic rules and implementation recipes.
+9. Optionally consult the [RPG architecture blueprint — version 3](source-notes/references/UNITY_TEMPLATE_ARCHITECTURE%203.md) for extended architecture background and mechanic examples.
 
 ## Human review
 

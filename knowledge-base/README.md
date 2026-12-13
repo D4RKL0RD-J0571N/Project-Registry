@@ -44,5 +44,11 @@ A broad source-file estimate across the 81 candidate roots found about **88,654 
 - [Neighborly Sim](projects/neighborly-sim.md)
 - [TrackA_Tourism_Rebuild](projects/tracka-tourism-rebuild.md)
 - [Lumina Engine](projects/lumina-engine.md)
+- [local-ai-companion](projects/local-ai-companion.md)
+- [local-ai-companion-agentic-version](projects/local-ai-companion-agentic-version.md)
+- [ai-research-agent](projects/ai-research-agent.md)
+- [gamedevagent](projects/gamedevagent.md)
+- [gamedevagent-back](projects/gamedevagent-back.md)
+- [unity_game_dev_crew](projects/unity-game-dev-crew.md)
 
 Every keep/document choice remains the human's. The knowledge base describes evidence; it does not decide which projects or patterns should be reused.

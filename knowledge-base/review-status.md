@@ -2,6 +2,8 @@
 
 All **81 project candidates** remain in the same review queue and keep/document decisions remain pending. RPG candidates are reviewed first because they provide the initial game-design context. Non-RPG projects will receive the same source, behavior, boundary, and reuse analysis afterward.
 
+Current coverage: **24 knowledge-base pages cover 25 candidate profiles** (the two Lumina profiles share identical source files and one linked note). These are selected, partial source reviews; **56 candidates still have only their inventory profile** and no code-grounded page.
+
 ## Selected systems with source reviewed
 
 These are partial system reviews, not complete audits of each project.
@@ -30,6 +32,12 @@ These projects use the same extraction depth as the RPG records. Their actual do
 | Portfolio Site | [Profile](../handoff/projects/portfolio-site-e1f9bcc.md) | Editable content state, local persistence, schema definitions, GitHub save endpoint |
 | TrackA_Tourism_Rebuild | [Profile](../handoff/projects/tracka-tourism-rebuild-b123373.md) | Typed page content, CTA flow, pricing-source split |
 | Lumina Engine (shared source) | [Lumina profile](../handoff/projects/lumina-automated-context-aware-engagement-com-a58ebc2.md), [LuminaEngine profile](../handoff/projects/luminaengine-d3e15b2.md) | Prompt orchestration, guardrails, mock RAG, redaction, audit, Edge Function parity gap |
+| local-ai-companion | [Profile](../handoff/projects/local-ai-companion-97488a0.md) | Conversation memory, entity/sentiment processing, semantic recall, local model call |
+| local-ai-companion-agentic-version | [Profile](../handoff/projects/local-ai-companion-agentic-version-96d1dd0.md) | Profile management, project scanning/reporting, README-to-code implementation gap |
+| ai-research-agent | [Profile](../handoff/projects/ai-research-agent-effb82f.md) | Crawl, chunk, embed, retrieve, analyze, report pipeline |
+| gamedevagent | [Profile](../handoff/projects/gamedevagent-9a729b0.md) | Sequential planning/code/review crew with directory and file tools |
+| gamedevagent-back | [Profile](../handoff/projects/gamedevagent-back-a3cc44c.md) | Staged code generation and separate human approval/apply helper |
+| unity_game_dev_crew | [Profile](../handoff/projects/unity-game-dev-crew-b8a8989.md) | Local LLM task runner, output staging, heuristic code checks |
 | 3-way Inventory Reconciliation | [Profile](../handoff/projects/3-way-inventory-reconciliation-main-45691c9.md) | Three-source discrepancy rules, carton/packaging cases, proportional BOM receipt allocation |
 | OmniFetch | [Profile](../handoff/projects/omnifetch-24b43df.md) | Job/item lifecycle, JSON persistence, bounded concurrent downloads, partial completion |
 | Fulcrum | [Profile](../handoff/projects/fulcrum-8ae9f88.md) | Stock observation replacement, order allocation, conflicts/readiness, simulation branches |

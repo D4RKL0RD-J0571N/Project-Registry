@@ -11,6 +11,8 @@ These are partial system reviews, not complete audits of each project.
 | 2DRPG | [Profile](../handoff/projects/2drpg-527efb7.md) | Per-skill XP progression; data validation; partial save/load behavior |
 | 2D_RPG-master | [Profile](../handoff/projects/2d-rpg-master-d2aad63.md) | Actor/stat data, base container, movement helpers, early level-threshold model |
 | Project-X | [Profile](../handoff/projects/project-x-b090314.md) | Use-based skill XP, actor XP, item pooling/inventory, player save DTO |
+| 3D Learning | [Profile](../handoff/projects/3d-learning-1c7183a.md) | Threshold progression, actor integration, perk points, unfinished save system |
+| Neighborly Sim | [Profile](../handoff/projects/neighborly-sim-7a908fd.md) | Time stages, NPC schedules, event triggers, conditional dialogue |
 | 1DayGame | [Profile](../handoff/projects/1daygame-9349fa3.md) | Prim-style maze generation, echo-based reveal, player input and exit event |
 | Prototype RGP | [Profile](../handoff/projects/prototype-rgp-460bbba.md) | Actor progression; inventory, equipment, and effect contracts |
 | DatingSimEngine — RPG 2026 | [Profile](../handoff/projects/datingsimengine-c7d8875.md) | Combat and health; inventory; seeded world-generation pipeline |
@@ -26,6 +28,8 @@ These projects use the same extraction depth as the RPG records. Their actual do
 | Project | Candidate profile | Reviewed areas |
 |---|---|---|
 | Portfolio Site | [Profile](../handoff/projects/portfolio-site-e1f9bcc.md) | Editable content state, local persistence, schema definitions, GitHub save endpoint |
+| TrackA_Tourism_Rebuild | [Profile](../handoff/projects/tracka-tourism-rebuild-b123373.md) | Typed page content, CTA flow, pricing-source split |
+| Lumina Engine (shared source) | [Lumina profile](../handoff/projects/lumina-automated-context-aware-engagement-com-a58ebc2.md), [LuminaEngine profile](../handoff/projects/luminaengine-d3e15b2.md) | Prompt orchestration, guardrails, mock RAG, redaction, audit, Edge Function parity gap |
 | 3-way Inventory Reconciliation | [Profile](../handoff/projects/3-way-inventory-reconciliation-main-45691c9.md) | Three-source discrepancy rules, carton/packaging cases, proportional BOM receipt allocation |
 | OmniFetch | [Profile](../handoff/projects/omnifetch-24b43df.md) | Job/item lifecycle, JSON persistence, bounded concurrent downloads, partial completion |
 | Fulcrum | [Profile](../handoff/projects/fulcrum-8ae9f88.md) | Stock observation replacement, order allocation, conflicts/readiness, simulation branches |

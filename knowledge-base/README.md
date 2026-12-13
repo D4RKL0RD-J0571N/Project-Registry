@@ -40,5 +40,9 @@ A broad source-file estimate across the 81 candidate roots found about **88,654 
 - [OmniFetch](projects/omnifetch.md)
 - [Fulcrum](projects/fulcrum.md)
 - [1DayGame](projects/1daygame.md)
+- [3D Learning](projects/3d-learning.md)
+- [Neighborly Sim](projects/neighborly-sim.md)
+- [TrackA_Tourism_Rebuild](projects/tracka-tourism-rebuild.md)
+- [Lumina Engine](projects/lumina-engine.md)
 
 Every keep/document choice remains the human's. The knowledge base describes evidence; it does not decide which projects or patterns should be reused.

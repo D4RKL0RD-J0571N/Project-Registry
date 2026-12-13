@@ -9,12 +9,14 @@ This is the first RPG-focused slice of the code-grounded library. It records pat
 | Use-based skill growth | [2DRPG](../projects/2drpg.md) | Skills have separate level/XP records, a tunable power curve, and use-based XP inputs. |
 | Older 2D RPG stat and container model | [2D_RPG-master](../projects/2d-rpg-master.md) | Actor stats initialize from data assets; container count logic exists, while progression remains a partial model. |
 | Skill and actor XP | [Project-X](../projects/project-x.md) | Use-based skills feed a separate actor XP award; save schema and inventory pooling have visible gaps. |
+| Actor XP and perk points | [3D Learning](../projects/3d-learning.md) | A separate progression object computes thresholds and grants one perk point per successful level-up. |
 | Character and perk progression | [3D 2D World](../projects/3d-2d-world.md) | Skill XP comes from events; aggregate skill-ups raise character level and perk points. |
 | Actor XP and inventory | [Prototype RGP](../projects/prototype-rgp.md) | Linear XP configuration, explicit level-up operation, item stack/instance containers, weight and slot limits, equipment slots, and unfinished save hooks. |
 | Combat and health | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Attack validation, weapon lookup, minimum damage, health events, death events, and test expectations. |
 | Faction relationships | [3D 2D World](../projects/3d-2d-world.md) | Pairwise disposition overrides, bounded reputation, bounties, and persisted faction state. |
 | Relationship and mood | [Character Companion Game](../projects/character-companion-game.md) | Interaction-zone affection changes map to mood tiers and short reactions. |
 | Conditional dialogue and narrative state | [VisualNovelEngine](../projects/visualnovelengine.md) | Dialogue choices check flags/stats/time/location and can fire state-changing actions. |
+| NPC schedules and social events | [Neighborly Sim](../projects/neighborly-sim.md) | Time stages, actor schedules, one-shot event triggers, and condition-filtered dialogue. |
 | Exploration and perception ability | [1DayGame](../projects/1daygame.md) | A spatial echo query reveals objects through an interface for a configured duration. |
 | Tactical run progression | [Signal Breacher](../projects/signal-breacher.md) | A separate run skill tree gates rank spending by parent nodes and branch investment. |
 

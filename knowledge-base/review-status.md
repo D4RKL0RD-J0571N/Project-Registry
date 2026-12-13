@@ -2,7 +2,7 @@
 
 All **81 project candidates** remain in the same review queue and keep/document decisions remain pending. RPG candidates are reviewed first because they provide the initial game-design context. Non-RPG projects will receive the same source, behavior, boundary, and reuse analysis afterward.
 
-Current coverage: **26 knowledge-base pages cover 27 candidate profiles** (the two Lumina profiles share identical source files and one linked note). These are selected, partial source reviews; **54 candidates still have only their inventory profile** and no code-grounded page.
+Current coverage: **27 knowledge-base pages cover 28 candidate profiles** (the two Lumina profiles share identical source files and one linked note). These are selected, partial source reviews; **53 candidates still have only their inventory profile** and no code-grounded page.
 
 ## Selected systems with source reviewed
 
@@ -41,6 +41,7 @@ These projects use the same extraction depth as the RPG records. Their actual do
 | gamedevagent-back | [Profile](../handoff/projects/gamedevagent-back-a3cc44c.md) | Staged code generation and separate human approval/apply helper |
 | unity_game_dev_crew | [Profile](../handoff/projects/unity-game-dev-crew-b8a8989.md) | Local LLM task runner, output staging, heuristic code checks |
 | 3-way Inventory Reconciliation | [Profile](../handoff/projects/3-way-inventory-reconciliation-main-45691c9.md) | Three-source discrepancy rules, carton/packaging cases, proportional BOM receipt allocation |
+| Enterprise AI CRM Human-in-the-Loop Orchestrator | [Profile](../handoff/projects/enterprise-ai-crm-human-in-the-loop-orchestra-0da98e5.md) | Inbound message flow, keyword guardrails, model context and confidence routing, approval/order/delivery path, WebSocket and audit boundaries |
 | OmniFetch | [Profile](../handoff/projects/omnifetch-24b43df.md) | Job/item lifecycle, JSON persistence, bounded concurrent downloads, partial completion |
 | Fulcrum | [Profile](../handoff/projects/fulcrum-8ae9f88.md) | Stock observation replacement, order allocation, conflicts/readiness, simulation branches |
 

@@ -59,6 +59,14 @@ The GDD frames this as a deliberately small, cozy character-interaction prototyp
 
 **Planned versus implemented:** the GDD lists dialogue, expression switching, and optional TTS/local AI as prototype ideas. The reviewed scripts confirm touch/reaction/affection/mood/save behavior; they do not establish that a full dialogue or AI system exists.
 
+## Enterprise AI CRM Human-in-the-Loop Orchestrator
+
+**Evidence level:** Code-reviewed customer messaging and human-review workflow; partial source scope.
+
+The FastAPI webhook persists incoming messages, runs literal substring guardrails, builds a business prompt, and routes model suggestions by confidence. Human approval invokes a channel adapter and can create a pending order; rejection deletes the suggestion and writes an audit event. The reviewed code also shows material gaps: automatic paths mark suggestions sent without delivery, delayed-send units disagree, the out-of-scope intent token casing differs, and the WebSocket manager has no durable per-client queue or event idempotency. See the [full code-grounded workflow and limitations](../../knowledge-base/projects/enterprise-ai-crm-human-in-the-loop-orchestrator.md).
+
+**Code paths read:** `server\routers\whatsapp.py`, `server\routers\conversations.py`, `server\routers\websocket.py`, `server\services\ai_agent.py`, `server\services\messaging_hub.py`, `server\services\whatsapp_service.py`, and `server\models.py` under `WEB Development\Enterprise-AI-CRM-Human-in-the-Loop-Orchestrator`.
+
 ## [Fulcrum](fulcrum-8ae9f88.md)
 
 **Evidence level:** Documentation-verified planning and simulation systems

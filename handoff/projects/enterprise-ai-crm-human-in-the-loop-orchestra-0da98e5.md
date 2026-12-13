@@ -26,7 +26,7 @@ README excerpt:
 
 > English | Español Un sistema de orquestación de IA de grado de producción que integra LLMs locales con WhatsApp para una comunicación con el cliente que cumple con las normas, es observable y está supervisada por humanos. Este proyecto implementa salvaguardas de seguridad deterministas, mapeo de intención dinámico y un flujo de trabajo de aprobación Human-in-the-Loop (HITL) en tiempo real. --- El Orquestador de CRM de IA para Empresas combina la **automatización de LLM**, la **aplicación de la seguridad** y la **revisión humana** en una única arquitectura impulsada por eventos. Está diseñado para entornos B2B donde las interacciones con los clientes deben cumplir con estrictas políticas operativas y de contenido. **Objetivos principales:** - Mantener el *control total y la auditabilidad* sobre cada salida de la IA. - Aplicar una **lógica de protección** determinista que distinga las *vio
 
-Mechanics/features captured in this pass: use the linked audit or README excerpt above where available. Other code behavior has not yet been inspected; no mechanics are inferred from file counts alone.
+Source-reviewed workflow summary: [code-grounded CRM notes](../../knowledge-base/projects/enterprise-ai-crm-human-in-the-loop-orchestrator.md) cover inbound message handling, guardrails, model context and confidence routing, human approval and rejection, order creation, channel delivery, and verified gaps between README claims and inspected code. This is a partial source review, not a full audit of all detected files.
 
 ## Searchable system clues (unverified)
 

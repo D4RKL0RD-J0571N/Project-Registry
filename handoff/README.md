@@ -12,6 +12,7 @@ This Markdown corpus is the first inventory pass for a future searchable “back
 6. Read [Recursive scan report](scan-report.md) for scan scope and limitations.
 7. Open `source-notes/` for existing registry audits and reusable-code references.
 8. Use [Code-grounded knowledge base](../knowledge-base/README.md) for source-derived behavior and actual code excerpts.
+9. Use [RPG architecture blueprint — version 3](source-notes/references/UNITY_TEMPLATE_ARCHITECTURE%203.md) for self-contained RPG mechanic rules and implementation recipes.
 
 ## Human review
 

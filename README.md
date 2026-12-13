@@ -5,6 +5,7 @@ Markdown inventory and reuse notes for a future searchable project “backpack�
 ## Start here
 
 - [Google AI Studio handoff](handoff/README.md)
+- [RPG architecture blueprint — version 3](UNITY_TEMPLATE_ARCHITECTURE%203.md)
 - [Project candidate index](handoff/projects/index.md)
 - [Mechanics and implementation search index](handoff/projects/mechanics-index.md)
 - [Verified mechanics and implementations](handoff/projects/verified-implementations.md)

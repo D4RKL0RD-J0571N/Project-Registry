@@ -17,7 +17,7 @@ These are partial system reviews, not complete audits of each project.
 | Neighborly Sim | [Profile](../handoff/projects/neighborly-sim-7a908fd.md) | Time stages, NPC schedules, event triggers, conditional dialogue |
 | 1DayGame | [Profile](../handoff/projects/1daygame-9349fa3.md) | Prim-style maze generation, echo-based reveal, player input and exit event |
 | Prototype RGP | [Profile](../handoff/projects/prototype-rgp-460bbba.md) | Actor progression; inventory, equipment, and effect contracts |
-| DatingSimEngine — RPG 2026 | [Profile](../handoff/projects/datingsimengine-c7d8875.md) | Combat and health; inventory; seeded world-generation pipeline |
+| DatingSimEngine — RPG 2026 | [Profile](../handoff/projects/datingsimengine-c7d8875.md) | Combat and health; inventory; seeded world generation; movement/stamina; resource harvesting; save-service integration gaps |
 | 3D 2D World | [Profile](../handoff/projects/3d-2d-world-74e7778.md) | Skill progression; faction reputation/disposition; event, service, pool, and inventory patterns |
 | VisualNovelEngine | [Profile](../handoff/projects/visualnovelengine-69a0f4a.md) | Dialogue graph, conditional choices, narrative actions, flag/time/stat persistence |
 | Character Companion Game | [Profile](../handoff/projects/character-companion-game-8f20a98.md) | Relationship-style affection, moods, reactions, and persistence |

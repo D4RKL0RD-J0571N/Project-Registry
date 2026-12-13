@@ -13,6 +13,9 @@ This is the first RPG-focused slice of the code-grounded library. It records pat
 | Character and perk progression | [3D 2D World](../projects/3d-2d-world.md) | Skill XP comes from events; aggregate skill-ups raise character level and perk points. |
 | Actor XP and inventory | [Prototype RGP](../projects/prototype-rgp.md) | Linear XP configuration, explicit level-up operation, item stack/instance containers, weight and slot limits, equipment slots, and unfinished save hooks. |
 | Combat and health | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Attack validation, weapon lookup, minimum damage, health events, death events, and test expectations. |
+| Movement and stamina | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Normalized movement and sprint speed use stamina as a gate, while stamina consumption remains a separate call. |
+| Resource collection | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Registered nodes can be harvested and regenerated; negative harvest requests and per-frame integer truncation expose edge cases. |
+| Save architecture | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Save envelopes and service are present, but reviewed gameplay systems are not registered as saveable. |
 | Faction relationships | [3D 2D World](../projects/3d-2d-world.md) | Pairwise disposition overrides, bounded reputation, bounties, and persisted faction state. |
 | Relationship and mood | [Character Companion Game](../projects/character-companion-game.md) | Interaction-zone affection changes map to mood tiers and short reactions. |
 | Conditional dialogue and narrative state | [VisualNovelEngine](../projects/visualnovelengine.md) | Dialogue choices check flags/stats/time/location and can fire state-changing actions. |
@@ -25,6 +28,8 @@ This is the first RPG-focused slice of the code-grounded library. It records pat
 - **Progression has distinct layers.** 2DRPG advances individual skills through use. Prototype RGP exposes actor XP and manual level-up. 3D 2D World aggregates skill-level gains into character levels and perk points. Signal Breacher uses in-run skill points and a gated tree. These are observed options with different pacing and persistence needs, not a universal rule.
 - **Equipment rules belong at the boundary.** Prototype RGP validates slot compatibility with item tags and checks inventory count and carry weight. Its current equip/save paths also expose gaps that should be resolved before reuse.
 - **Combat can be kept as a testable domain flow.** DatingSimEngine separates a damage calculator from a combat service, health manager, and event publication. Its current damage model is intentionally minimal and has no active critical-hit system.
+- **Movement and resource loops need integration checks.** In DatingSimEngine, sprinting checks stamina but the reviewed movement flow does not drain it; resource harvesting accepts negative amounts, and small regeneration rates can be lost to per-frame integer truncation.
+- **A save API is not the same as persisted gameplay.** DatingSimEngine has a save service and a game-state DTO, but the reviewed registration path only registers the test saveable system; no gameplay saveables were found.
 - **World and social state can be data driven.** 3D 2D World resolves faction pairs and persists reputation/bounty state. DatingSimEngine uses ordered generation steps with per-system random streams.
 - **The source base contains incomplete prototypes.** Notes explicitly identify stubs, missing persistence, simplified formulas, and implementation mismatches. Preserve these caveats alongside the reusable parts.
 

@@ -2,7 +2,8 @@
 
 - **Candidate:** [DatingSimEngine](../../handoff/projects/datingsimengine-c7d8875.md)
 - **Reviewed nested project:** `Game Development\DatingSimEngine\RPG 2026`
-- **Evidence level:** Source checked for combat, inventory, and world-generation pipeline; test source read, not run.
+- **Reviewed scope:** Combat, inventory, world generation, player movement/stamina, resource harvesting, and persistence integration.
+- **Evidence level:** Source checked for the listed systems; combat test source read, not run.
 - **Human keep/document decision:** Pending.
 
 This root contains multiple nested projects and versions. Findings here apply only to the `RPG 2026` folder reviewed below.
@@ -38,6 +39,36 @@ Source: `RPG 2026\Assets\Scripts\Domain\InventorySystem\InventoryService.cs` and
 Source: `RPG 2026\Assets\Scripts\Domain\WorldGeneration\WorldGenPipeline.cs` and `SeedSystem.cs`.
 
 **Observed implementation detail:** `Run()` executes the seed step once before the loop and again as the first loop step. No generation step runs between those calls, so the streams are reset before use. The duplicate execution is present in source; its runtime impact was not tested.
+
+## Player movement and stamina
+
+`PlayerActor` defaults to 100 stamina, movement speed 5, and a sprint multiplier of 2. `PlayerMovementService` ignores a zero input, normalizes the input to prevent faster diagonal movement, maps its two axes to world X/Z, advances position by `speed × deltaTime`, and publishes `PlayerMovedEvent`. Sprint input only changes the speed calculation when stamina is above zero.
+
+**Boundary:** The movement service does not call `StaminaService` to drain stamina, and it does not update the actor's `IsSprinting` property. Stamina drain, restore, and regeneration are separate explicit service calls. The reviewed runtime flow therefore allows sprint movement without consuming stamina unless another caller applies the drain. The stamina event's reported previous value is computed after the clamped state change, so it can be inaccurate when a drain reaches zero or a restore reaches the maximum.
+
+Source: `RPG 2026\Assets\Scripts\Domain\ActorSystem\PlayerActor.cs`, `PlayerMovementService.cs`, `StaminaService.cs`, and `Events\StaminaChangedEvent.cs`.
+
+```csharp
+bool isSprinting = sprintEvent?.IsSprinting == true && CanSprint(player);
+var effectiveSpeed = player.GetEffectiveMovementSpeed(isSprinting);
+var newPosition = player.Position + movement3D * effectiveSpeed * deltaTime;
+```
+
+## Resource harvesting and regeneration
+
+`ResourceService` owns registered nodes by ID. A harvest request is ignored for unknown nodes or requests rejected by `CanHarvest`; successful harvests publish the actual amount and resource type. Each service update calls `Regenerate` on every registered node. Nodes start at the resource data's maximum and receive a generated GUID.
+
+**Boundary:** `CanHarvest` checks availability and depletion but does not reject zero or negative amounts. A negative amount passes the check, and `Harvest` subtracts that negative value, increasing the node's resources beyond its configured maximum. Regeneration also truncates `rate × deltaTime` to an integer on every update, with no fractional remainder stored, so small per-frame rates can produce no regeneration. `LastHarvestTime` uses `Environment.TickCount` and is not used by the regeneration calculation.
+
+Source: `RPG 2026\Assets\Scripts\Domain\ResourceSystem\ResourceService.cs`, `ResourceNode.cs`, and `Events\ResourceHarvestEvent.cs`.
+
+## Persistence design and runtime integration
+
+`PersistenceService` gathers JSON strings from registered `ISaveable` systems into a `SaveData` envelope, writes it under Unity's persistent data path by default, and routes matching stored data back to registered systems on load. It also supports save-listing/deletion, timed auto-save, success/error events, and optional backups. `GameBootstrapper` registers and updates the service.
+
+**Integration gap:** In the reviewed `Assets\Scripts` tree, the only `ISaveable` implementation and `RegisterSaveable` call are in `PersistenceTestRunner`; no gameplay system is registered for saving. `GameState` defines player, world, inventory, resource, and combat fields, but no runtime references to it were found. The current runtime save path uses the separate `SaveData` per-system envelope, so the presence of `GameState` does not establish that those gameplay fields are actually saved.
+
+Source: `RPG 2026\Assets\Scripts\Domain\PersistenceSystem\ISaveable.cs`, `GameState.cs`, `Infrastructure\PersistenceSystem\PersistenceService.cs`, `SaveData.cs`, and `PersistenceTestRunner.cs`; `Core\GameBootstrapper.cs`.
 
 ## Reuse inference
 

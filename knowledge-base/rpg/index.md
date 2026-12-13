@@ -1,0 +1,27 @@
+# RPG systems index
+
+This is the first RPG-focused slice of the code-grounded library. It records patterns found in existing projects; it does not prescribe one final RPG design. The sections below keep mechanics, implementation, unfinished areas, and reuse inferences separate so an LLM can answer from evidence without treating every prototype as finished or correct.
+
+## Source-reviewed examples
+
+| System | Project evidence | What the source shows |
+|---|---|---|
+| Use-based skill growth | [2DRPG](../projects/2drpg.md) | Skills have separate level/XP records, a tunable power curve, and use-based XP inputs. |
+| Character and perk progression | [3D 2D World](../projects/3d-2d-world.md) | Skill XP comes from events; aggregate skill-ups raise character level and perk points. |
+| Actor XP and inventory | [Prototype RGP](../projects/prototype-rgp.md) | Linear XP configuration, explicit level-up operation, item stack/instance containers, weight and slot limits, equipment slots, and unfinished save hooks. |
+| Combat and health | [DatingSimEngine — RPG 2026](../projects/datingsimengine-rpg-2026.md) | Attack validation, weapon lookup, minimum damage, health events, death events, and test expectations. |
+| Faction relationships | [3D 2D World](../projects/3d-2d-world.md) | Pairwise disposition overrides, bounded reputation, bounties, and persisted faction state. |
+| Relationship and mood | [Character Companion Game](../projects/character-companion-game.md) | Interaction-zone affection changes map to mood tiers and short reactions. |
+| Tactical run progression | [Signal Breacher](../projects/signal-breacher.md) | A separate run skill tree gates rank spending by parent nodes and branch investment. |
+
+## Cross-project observations
+
+- **Progression has distinct layers.** 2DRPG advances individual skills through use. Prototype RGP exposes actor XP and manual level-up. 3D 2D World aggregates skill-level gains into character levels and perk points. Signal Breacher uses in-run skill points and a gated tree. These are observed options with different pacing and persistence needs, not a universal rule.
+- **Equipment rules belong at the boundary.** Prototype RGP validates slot compatibility with item tags and checks inventory count and carry weight. Its current equip/save paths also expose gaps that should be resolved before reuse.
+- **Combat can be kept as a testable domain flow.** DatingSimEngine separates a damage calculator from a combat service, health manager, and event publication. Its current damage model is intentionally minimal and has no active critical-hit system.
+- **World and social state can be data driven.** 3D 2D World resolves faction pairs and persists reputation/bounty state. DatingSimEngine uses ordered generation steps with per-system random streams.
+- **The source base contains incomplete prototypes.** Notes explicitly identify stubs, missing persistence, simplified formulas, and implementation mismatches. Preserve these caveats alongside the reusable parts.
+
+## Next RPG reviews
+
+Review the remaining candidate sources for actor models, combat, items/equipment, skills, dialogue, world simulation, quests, saves, and test contracts. The next set is listed in [source review status](../review-status.md); all 81 projects will use the same evidence format.

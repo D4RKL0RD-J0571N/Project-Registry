@@ -11,6 +11,7 @@ This Markdown corpus is the first inventory pass for a future searchable “back
 5. Use [Development root inventory](inventory/areas-and-children.md) to triage collections, ambiguous folders, and work areas.
 6. Read [Recursive scan report](scan-report.md) for scan scope and limitations.
 7. Open `source-notes/` for existing registry audits and reusable-code references.
+8. Use [Code-grounded knowledge base](../knowledge-base/README.md) for source-derived behavior and actual code excerpts.
 
 ## Human review
 
@@ -18,7 +19,7 @@ Every candidate is left with a pending human decision. Any “worth documenting�
 
 ## Data limitations
 
-This pass catalogs project roots and documentation signals. It does not yet inspect every source file or fully explain every mechanic. Profiles mark uninspected behavior explicitly; use them as an index and starting corpus, not as a verified technical encyclopedia.
+This folder catalogs project roots and documentation signals. It does not inspect every source file or fully explain every mechanic. Profiles mark uninspected behavior explicitly. Source-level findings and excerpts are being added to the sibling `knowledge-base/` folder.
 
 ## Scan
 

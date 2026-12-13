@@ -1,0 +1,36 @@
+# Source review status
+
+All **81 project candidates** remain in the same review queue and keep/document decisions remain pending. RPG candidates are reviewed first because they provide the initial game-design context. Non-RPG projects will receive the same source, behavior, boundary, and reuse analysis afterward.
+
+## Selected systems with source reviewed
+
+These are partial system reviews, not complete audits of each project.
+
+| Project | Candidate profile | Reviewed areas |
+|---|---|---|
+| 2DRPG | [Profile](../handoff/projects/2drpg-527efb7.md) | Per-skill XP progression; data validation; partial save/load behavior |
+| Prototype RGP | [Profile](../handoff/projects/prototype-rgp-460bbba.md) | Actor progression; inventory, equipment, and effect contracts |
+| DatingSimEngine — RPG 2026 | [Profile](../handoff/projects/datingsimengine-c7d8875.md) | Combat and health; inventory; seeded world-generation pipeline |
+| 3D 2D World | [Profile](../handoff/projects/3d-2d-world-74e7778.md) | Skill progression; faction reputation/disposition; event, service, pool, and inventory patterns |
+| Character Companion Game | [Profile](../handoff/projects/character-companion-game-8f20a98.md) | Relationship-style affection, moods, reactions, and persistence |
+| Signal Breacher | [Profile](../handoff/projects/signal-breacher-991ce2d.md) | Tactical skills, generated weapons, swarm movement, run configuration, and save envelopes |
+
+## Cross-domain source reviews
+
+These projects use the same extraction depth as the RPG records. Their actual domain is preserved instead of being relabeled as game mechanics.
+
+| Project | Candidate profile | Reviewed areas |
+|---|---|---|
+| Portfolio Site | [Profile](../handoff/projects/portfolio-site-e1f9bcc.md) | Editable content state, local persistence, schema definitions, GitHub save endpoint |
+| 3-way Inventory Reconciliation | [Profile](../handoff/projects/3-way-inventory-reconciliation-main-45691c9.md) | Three-source discrepancy rules, carton/packaging cases, proportional BOM receipt allocation |
+| OmniFetch | [Profile](../handoff/projects/omnifetch-24b43df.md) | Job/item lifecycle, JSON persistence, bounded concurrent downloads, partial completion |
+| Fulcrum | [Profile](../handoff/projects/fulcrum-8ae9f88.md) | Stock observation replacement, order allocation, conflicts/readiness, simulation branches |
+
+## Queue rules
+
+- A project is not marked fully reviewed after inspecting only a few systems.
+- Apply the [same project-record template](project-record-template.md) to all candidates, including non-game projects; document domain rules and workflow instead of forcing RPG terminology onto them.
+- The remaining candidates are still registered in [Project candidates](../handoff/projects/index.md); their current profiles retain source clues and documentation evidence.
+- Backups, nested projects, design collections, and non-game applications stay in the queue until the human decides otherwise.
+- When a project has no source code, its entry records what its documents support and labels implementation behavior as unknown.
+- Current top RPG follow-ups include 2D_RPG-master, Project-X, VisualNovelEngine, 1DayGame, and the other nested DatingSimEngine versions. The complete queue remains the 81-profile index.

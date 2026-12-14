@@ -1,0 +1,8 @@
+{
+  "name": "Project Backpack — Project Registry",
+  "description": "Searchable knowledge base and inventory explorer for the D:\\Development project registry, mechanics index, code-grounded reviews, and audits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
